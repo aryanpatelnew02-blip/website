@@ -1,0 +1,81 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#dff5ff;
+
+    font-family:'Poppins',sans-serif;
+
+    overflow:hidden;
+}
+
+.card{
+
+    background:white;
+
+    width:90%;
+    max-width:650px;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    animation:fadeIn 1.5s ease;
+}
+
+h1{
+
+    color:#2c5d8a;
+
+    margin-bottom:25px;
+
+    font-family:'Caveat',cursive;
+
+    font-size:3rem;
+}
+
+p{
+
+    color:#4b6b82;
+
+    font-size:1.3rem;
+
+    line-height:1.8;
+}
+
+.signature{
+
+    margin-top:30px;
+
+    font-family:'Caveat',cursive;
+
+    font-size:2rem;
+
+    color:#2c5d8a;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

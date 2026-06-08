@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+    overflow:hidden;
+
+    font-family:'Poppins',sans-serif;
+}
+
+body::before{
+    content:"";
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    background-image:url("../assets/images/bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    filter:blur(8px);
+    transform:scale(1.1);
+
+    z-index:-1;
+}
+
+.container{
+    position:relative;
+    z-index:1;
+
+    width:100%;
+    max-width:430px;
+    text-align:center;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:430px;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+.icon{
+    width:210px;
+    margin-bottom:25px;
+
+    /* soft glow */
+    filter:
+        drop-shadow(0 0 15px rgba(255,255,255,0.4))
+        drop-shadow(0 0 30px rgba(255,255,255,0.25));
+
+    /* fade borders */
+    -webkit-mask-image: radial-gradient(
+        circle,
+        rgba(0,0,0,1) 60%,
+        rgba(0,0,0,0) 100%
+    );
+    mask-image: radial-gradient(
+        circle,
+        rgba(0,0,0,1) 60%,
+        rgba(0,0,0,0) 100%
+    );
+}
+
+.title{
+    font-size:3rem;
+    font-weight:800;
+    color:#111;
+    line-height:1.05;
+
+    text-shadow:
+        0 0 8px rgba(89,167,255,0.8),
+        0 0 20px rgba(89,167,255,0.6),
+        0 0 35px rgba(89,167,255,0.4);
+}
+
+/* .title span{
+    display:block;
+    color:#59A7FF;
+} */
+
+.creator{
+    margin-top:25px;
+
+    font-family:'Caveat',cursive;
+
+    font-size:2rem;
+
+    color:#6d4f04;
+}
+
+.subtitle{
+    margin-top:15px;
+
+    color:#3a34d7;
+
+    font-size:1rem;
+}
+
+.open-btn{
+    margin-top:45px;
+
+    border:none;
+
+    padding:18px 60px;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        135deg,
+        #01061d,
+        #182778
+    );
+
+    color:white;
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.15);
+
+    transition:.3s;
+}
+
+.open-btn:hover{
+    transform:translateY(-3px);
+}
